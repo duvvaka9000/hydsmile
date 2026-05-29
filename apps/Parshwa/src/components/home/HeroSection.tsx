@@ -73,23 +73,23 @@ export default function HeroSection() {
 <br />
           
 
-          <span className="text-yellow-500">RITHIKA</span>{" "}
+          <span className="text-primary">Smile Miles</span>{" "}
 
 
           <span
             className="
-            text-red-600
+            text-primary
             "
           >
 
-            {" "}DENTAL CARE
+            {" "}Dental Care
 
           </span>
           
 
         </h1>
 
-        <h2 className= "text-2xl mb-8 "> <span > Expert Care for Brighter Smiles </span> </h2>
+        <h2 className= "text-3xl mb-8 "> <span > Smile  for  life  </span> </h2>
 
 
 
@@ -114,7 +114,7 @@ Affordable & Emergency Dental Care in Hyderabad
 
 <br />
 
-We provide complete dental care in Madhura Nagar   with experienced dentists, advanced sterilized equipment, and patient-focused treatments.
+We provide complete dental care in Begumpet with experienced dentists, advanced sterilized equipment, and patient-focused treatments.
 
 From routine teeth cleaning and root canal treatments to cosmetic dentistry, dental implants, and emergency care — all your dental needs under one roof.
 
@@ -157,7 +157,7 @@ font-semibold
 text-primary
 ">
 
-⭐Madhura Nagar Top-Rated Dental Clinic
+⭐Begumpet Top-Rated Dental Clinic
 
 </p>
 

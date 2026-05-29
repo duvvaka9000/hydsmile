@@ -15,7 +15,7 @@ const stats = [
 
 icon:Star,
 
-value:"5",
+value:"4.7",
 
 label:
 "Google Rating"
@@ -26,7 +26,7 @@ label:
 
 icon:Award,
 
-value:"4+",
+value:"22+",
 
 label:
 "Years Experience"
@@ -37,7 +37,7 @@ label:
 
 icon:Users,
 
-value:"9K+",
+value:"50K+",
 
 label:
 "Happy Patients"
@@ -116,7 +116,7 @@ tracking-wide
 mb-4
 ">
 
-Meet Our Doctor
+Meet Our Doctors
 
 </p>
 
@@ -130,7 +130,7 @@ leading-tight
 mb-6
 ">
 
-Dr.Ravi
+Dr. Srikanth Guduguntla
 
 
 
@@ -140,7 +140,7 @@ font-medium
 mb-8
 ">
 
-BDS (Dental Surgeon)
+BDS, MDS (Dental Surgeon)
 
 </p>
 
@@ -161,7 +161,7 @@ font-semibold
 ">
  
 
-RITHIKA DENTAL CARE
+Smile Miles Dental Care
 </span>
 
 .

@@ -7,35 +7,35 @@ const reviews = [
     time: "2 weeks ago",
     initial: "R",
     color: "bg-blue-500",
-    text: "Best Dentist in Hyderabad i am currently doing my Invisalign treatment with Dr. Ravi  at Dr. Ravi  who is a Certified Invisalign Provider, and I am so happy with the results. The aligners are comfortable and the process has been very smooth.",
+    text: "Best Dentist in Hyderabad i am currently doing my Invisalign treatment with Dr. Srikanth  at smile miles  who is a Certified Invisalign Provider, and I am so happy with the results. The aligners are comfortable and the process has been very smooth.",
   },
   {
     name: "Jahnvi Trivedi",
     time: "1 day ago",
     initial: "J",
     color: "bg-red-500",
-    text: "I have visited here for my tooth filing and Dr. Ravi  did take good care, did suggest all the possible options and did the treatment very well. Thanks to his skills, would highly recommend him to anyone.",
+    text: "I have visited here for my tooth filing and Dr. Srikanth  did take good care, did suggest all the possible options and did the treatment very well. Thanks to his skills, would highly recommend him to anyone.",
   },
   {
     name: "Pintu Sk",
     time: "2 months ago",
     initial: "P",
     color: "bg-green-500",
-    text: "The Dentist Dr. Ravi  extremely warm, friendly and easy to work with. helped me get set up to remove the wisdom teeth which were causing severe pain. will definitely be coming back for my dental care.",
+    text: "The Dentist Dr. Srikanth  extremely warm, friendly and easy to work with. helped me get set up to remove the wisdom teeth which were causing severe pain. will definitely be coming back for my dental care.",
   },
   {
     name: "Ajay Pandey",
     time: "a month ago",
     initial: "A",
     color: "bg-purple-500",
-    text: "Happy with Minimum visit painless, bloodless and suturless single unit dental implant treatment done from Dr. Ravi  and again I am saying that satisfied with overall result. Highly recommend Dr. Ravi , Dahisar.",
+    text: "Happy with Minimum visit painless, bloodless and suturless single unit dental implant treatment done from Dr. Srikanth  and again I am saying that satisfied with overall result. Highly recommendDr. Srikanth.",
   },
   {
     name: "Anita Dheevaar",
     time: "2 months ago",
     initial: "A",
     color: "bg-orange-500",
-    text: "I came from KPHB to do my tooth removal dental treatment from Dr. Ravi ... Dr. Ravi , provided me with best dental care experience I have had till now. Professional, courteous, friendly and extremely helpful.",
+    text: "I came from KPHB to do my tooth removal dental treatment from Dr. Srikanth ...Dr. Srikanth , provided me with best dental care experience I have had till now. Professional, courteous, friendly and extremely helpful.",
   },
 ];
 
@@ -142,7 +142,7 @@ export default function ReviewsSection() {
         {/* BUTTONS */}
 <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
   <a
-    href="https://www.google.com/maps/place/DR.+Drishti's+Parshwa+Dental+Clinic/@19.2118952,72.8445532,17z/data=!4m8!3m7!1s0x3be7b75728e33b75:0xd1fedbec93e15290!8m2!3d19.2119225!4d72.8443922!9m1!1b1!16s%2Fg%2F11ms9fnxw0?entry=ttu&g_ep=EgoyMDI2MDQxMi4wIKXMDSoASAFQAw%3D%3D"
+    href="https://www.google.com/maps/place/Smile+Miles+Dental+Care/@17.4452474,78.4614766,16.33z/data=!4m18!1m9!3m8!1s0x3bcb90bcbdbccf6f:0xae663f50614d01e4!2sSmile+Miles+Dental+Care!8m2!3d17.445282!4d78.462359!9m1!1b1!16s%2Fg%2F1v42d7gl!3m7!1s0x3bcb90bcbdbccf6f:0xae663f50614d01e4!8m2!3d17.445282!4d78.462359!9m1!1b1!16s%2Fg%2F1v42d7gl!5m2!1e2!1e4?entry=ttu&g_ep=EgoyMDI2MDUyNi4wIKXMDSoASAFQAw%3D%3D"
     target="_blank"
     rel="noreferrer"
     className="inline-flex items-center gap-2 rounded-md border border-slate-400 bg-white px-5 py-2 text-sm font-semibold text-slate-900 shadow-sm transition hover:bg-slate-100"
@@ -152,7 +152,7 @@ export default function ReviewsSection() {
   </a>
 
   <a
-    href="https://www.google.com/search?sca_esv=317ac58a646953f7&rlz=1C1FHFK_enIN1184IN1184&sxsrf=ANbL-n6QwymY1LwWCw-C2BhQenz0tLZn1Q:1779707457464&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOVP1gnWU5_Sck6alTtX0m5GNKUZ5xMB-wBnQ1pSnOxaK-NaqOoHVoHw7ayxrBsTPBk8WUAok-Qlv3HQ0QdYeTN5WW01HVwgjl16FPH2vAoiJQxft1w%3D%3D&q=RITHIKA+DENTAL+CARE+Reviews&sa=X&ved=2ahUKEwianbn2ptSUAxXwbWwGHe2PCP0Q0bkNegQIJRAF&biw=1280&bih=813&dpr=0.8#lrd=0x3bcb911acb60e843:0x98084f7154ff9d15,3,,,,"
+    href="https://www.google.com/search?sca_esv=c18721e5b7b34c1a&rlz=1C1FHFK_enIN1184IN1184&sxsrf=ANbL-n4g_9sQ-Q_N51kGow1US6GJtVvZAA:1780055797968&si=AL3DRZHrmvnFAVQPOO2Bzhf8AX9KZZ6raUI_dT7DG_z0kV2_xywrvxh7jj_lj1bNBHs9EsdnXciBgn8OIlo2oa2wlyQ-5mnmAhDCHHTmS8QII_slHgH38DEt3EoTaOvGfHQfkxMpj2zm7KXR6Kf_A0P9CIvMeXl1yQ%3D%3D&q=Smile+Miles+Dental+Care+Reviews&sa=X&ved=2ahUKEwjEp5LMuN6UAxVHSGwGHRj7C1sQ0bkNegQIMRAH&biw=1365&bih=868&dpr=0.75#lrd=0x3bcb90bcbdbccf6f:0xae663f50614d01e4,3,,,,"
     target="_blank"
     rel="noreferrer"
     className="inline-flex items-center gap-2 rounded-md bg-amber-400 px-5 py-2 text-sm font-semibold text-black shadow-sm transition hover:bg-amber-300"

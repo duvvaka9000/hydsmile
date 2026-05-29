@@ -133,7 +133,7 @@ const faqs = [
   "Who is the best dentist in Hyderabad?",
   
   answer:
-  "RITHIKA DENTAL CARE provides advanced painless dental treatments."
+  "Smile Miles DENTAL CARE provides advanced painless dental treatments."
   
   },
   
@@ -547,7 +547,7 @@ h-[500px]
 <iframe
 
 src="
-https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d60899.93116448038!2d78.4162887!3d17.4479505!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb911acb60e843%3A0x98084f7154ff9d15!2sRITHIKA%20DENTAL%20CARE!5e0!3m2!1sen!2sin!4v1779703282313!5m2!1sen!2sin
+https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.3040805362807!2d78.46231361483089!3d17.4451541!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb90bcbdbccf6f%3A0xae663f50614d01e4!2sSmile%20Miles%20Dental%20Care!5e0!3m2!1sen!2sin!4v1780053366320!5m2!1sen!2sin
 "
 
 className="

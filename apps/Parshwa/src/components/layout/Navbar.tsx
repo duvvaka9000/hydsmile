@@ -69,12 +69,12 @@ export default function Navbar() {
         >
           <img
             src="/logo.png"
-            alt="RITHIKA DENTAL CARE logo"
+            alt="Smile Miles Dental Care logo"
             className="h-12 w-12 sm:h-14 sm:w-14 md:h-16 md:w-16 object-contain shrink-0"
           />
           <div className="flex flex-col leading-none whitespace-nowrap min-w-0">
             <span className="text-lg sm:text-xl md:text-4xl font-bold text-foreground">
-            RITHIKA 
+            Smile Miles
             </span>
             <span className="text-left text-xs sm:text-base font-medium text-primary tracking-wider uppercase text-foreground">
             DENTAL CARE
